@@ -11,3 +11,12 @@ body{
     background-color: var(--main-color);
 }
 
+header{
+    display: flex;
+    justify-content: center;
+}
+
+.logo{
+    max-width: 200px;
+}
+

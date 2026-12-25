@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-require __DIR__ . '/createdb.php';
+require __DIR__ . '/booking.php';
 ?>
 
 <!DOCTYPE html>
@@ -17,6 +17,7 @@ require __DIR__ . '/createdb.php';
 
 <body>
     <header>
+        <img class="logo" src="/images/Hunter-Liscence.svg" alt="Logo">
     </header>
     <main>
         <div class="heroImage">
@@ -25,7 +26,9 @@ require __DIR__ . '/createdb.php';
             </div>
         </div>
     </main>
-
+    <?php if (isset($_GET['booked'])): ?>
+        <p>Thank you, your booking is confirmed!</p>
+    <?php endif; ?>
     <form action="" method="POST">
         <div>
             <label for="visitorName">Enter your name</label>
@@ -33,7 +36,7 @@ require __DIR__ . '/createdb.php';
         </div>
 
         <div>
-            <label virtualkeyboardpolicy="true" for="roomType"></label>
+            <label for="roomType">Choose room type</label>
 
             <select name="roomType" id="roomType">
                 <option value="budget">Budget</option>
