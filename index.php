@@ -13,17 +13,43 @@ require __DIR__ . '/booking.php';
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Yorknew City Hotel</title>
     <link rel="stylesheet" href="/index.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Petrona:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 </head>
 
 <body>
     <header>
-        <img class="logo" src="/images/Hunter-Liscence.svg" alt="Logo">
+        <div class="navBox">
+            <div>
+                <nav class="optionBoxOne">
+                    <h2 class="exploreTitle">explore</h2>
+                    <div class="exploreOptions">
+                        <a href="#">Envoirment</a>
+                        <a href="#">Rooms</a>
+                    </div>
+                </nav>
+            </div>
+
+            <div class="logoBox">
+                <img class="logo" src="/images/Hunter-Liscence.svg" alt="Logo">
+            </div>
+
+            <div>
+                <nav class="optionBoxTwo">
+                    <h2 class="exploreTitle">explore</h2>
+                    <div class="exploreOptions">
+                        <a href="#">Envoirment</a>
+                        <a href="#">Rooms</a>
+                    </div>
+                </nav>
+            </div>
+        </div>
     </header>
     <main>
-        <div class="heroImage">
-            <div class="hotelName">
-                <h1>Yorknew</h1>
-            </div>
+        <div class="hotelName">
+            <h1>Yorknew</h1>
         </div>
     </main>
     <?php if (isset($_GET['booked'])): ?>
