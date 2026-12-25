@@ -17,6 +17,7 @@ require __DIR__ . '/booking.php';
 
 <body>
     <header>
+        <img class="logo" src="/images/Hunter-Liscence.svg" alt="Logo">
     </header>
     <main>
         <div class="heroImage">
