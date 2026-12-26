@@ -2,19 +2,19 @@
 
 declare(strict_types=1);
 
-require __DIR__ . '/../multiple-use-documents/head.php';
-require __DIR__ . '/../multiple-use-documents/booking.php';
+require __DIR__ . '/../multiple-use/head.php';
+require __DIR__ . '/../multiple-use/booking.php';
 ?>
 
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
-    <link rel="stylesheet" href="/multiple-use-documents/booking.css">
+    <link rel="stylesheet" href="/multiple-use/booking.css">
 </head>
 
 <body>
-    <?php require __DIR__ . '/../multiple-use-documents/header.php'; ?>
+    <?php require __DIR__ . '/../multiple-use/header.php'; ?>
     <main>
 
         <?php if (isset($_GET['booked'])): ?>

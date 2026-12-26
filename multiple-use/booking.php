@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-require __DIR__ . '/../single-use-documents/createdb.php';
+require __DIR__ . '/../single-use/createdb.php';
 
 $errors = [];
 
@@ -22,7 +22,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $errors[] = 'Please enter an avalaible room';
     }
     if ($bookingStart < '2027-01-01' || $bookingEnd > '2027-01-31') {
-        $errors[] = 'Dates must be in March 2027.';
+        $errors[] = 'Dates must be in January 2027.';
     }
     if ($bookingEnd <= $bookingStart) {
         $errors[] = 'Please enter eligible date';
@@ -63,7 +63,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 ':end' => $bookingEnd,
             ]);
 
-            header('Location: /multiple-use-documents/index.php?booked=1');
+            header('Location: /single-use/bookingsite.php?booked=1');
             exit;
         }
     }

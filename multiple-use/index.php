@@ -17,7 +17,7 @@ require __DIR__ . '/booking.php';
     <main>
         <div class="mainContent">
             <div class="mainDescription">
-                <h1 class="descriptionTitleh1">The Worlds most <br> <span class="exotic">exotic</span> island</h1>
+                <h1 class="descriptionTitleh1">The Worlds Most <br> <span class="exotic">Exotic</span> Island</h1>
                 <h2 class="descriptionTitleh2">Book your stay now</h2>
             </div class="cardBox">
             <div class="imageCards">
