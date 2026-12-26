@@ -29,24 +29,30 @@
 /* form */
 form{
     margin: 0;
+    text-align: center;
 }
 
 form > div{
     display: flex;
     flex-direction: column;
+    align-items: center;
     margin-bottom: var(--medium-gap);
 }
 
 form input,
 form select,
 form button{
-    width: fit-content;
+    box-sizing: border-box;
+    width: 200px;
 }
 
 label{
     color: white;
     font-family: var(--secondary-font);
     font-size: var(--L-font-size);
+    white-space: nowrap;
+    width: 100%;
+    text-align: left;
 }
 
 span{
@@ -55,11 +61,12 @@ span{
 }
 
 .inputFeild{
-    width: fit-content;
+    width: 450px;
 }
 
 .inputFeild input,
-.inputFeild select{
+.inputFeild select,
+.inputFeild button{
     box-sizing: border-box;
     width: 100%;
 }
@@ -68,4 +75,22 @@ span{
 .errorMessage{
     display: flex;
     flex-direction: column;
+}
+
+.nameField,
+.roomField,
+.startField,
+.endField,
+.confirmField{
+    font-size: var(--M-font-size);
+    font-family: var(--title-font);
+
+    background-color: var(--accent-color);
+    color: var(--background-color);
+    box-sizing: border-box;
+    width: 200px;
+    height: 40px;
+    border-radius: 16px;
+    border: none;
+    text-align: center;
 }

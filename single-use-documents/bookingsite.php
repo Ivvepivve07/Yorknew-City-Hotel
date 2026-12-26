@@ -27,13 +27,13 @@ require __DIR__ . '/../multiple-use-documents/booking.php';
                 <form action="" method="POST">
                     <div class="inputFeild">
                         <label for="visitorName">Enter your <span>Name:</span></label>
-                        <input name="inputName" type="text" id="visitorName" required />
+                        <input class="nameField" name="inputName" type="text" id="visitorName" placeholder="Gon Freecss" required />
                     </div>
 
-                    <div class="inputFeild">
+                    <div class=" inputFeild">
                         <label for="roomType">Choose <span>Room</span> type:</label>
 
-                        <select name="roomType" id="roomType">
+                        <select class="roomField" name="roomType" id="roomType">
                             <option value="budget">Budget</option>
                             <option value="standard">standard</option>
                             <option value="luxury">Luxury</option>
@@ -43,14 +43,14 @@ require __DIR__ . '/../multiple-use-documents/booking.php';
                     <div class="inputFeild">
 
                         <label for="bookingStart">Choose <span>First</span> Day:</label>
-                        <input name="inputStartDate" type="date" id="bookingStart" min="2027-01-01" required />
+                        <input class="startField" value="name here" name="inputStartDate" type="date" id="bookingStart" min="2027-01-01" required />
                     </div>
                     <div class="inputFeild">
                         <label for="bookingEnd">Choose <span>Last</span> Day</label>
-                        <input name="inputEndDate" type="date" id="bookingEnd" min="2027-01-01" max="2027-03-31" required />
+                        <input class="endField" name="inputEndDate" type="date" id="bookingEnd" min="2027-01-01" max="2027-03-31" required />
                     </div>
                     <div class="inputFeild confirmButton">
-                        <button>confirm information</button>
+                        <button class="confirmField">confirm information</button>
                     </div>
                 </form>
             </div>
