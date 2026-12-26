@@ -14,6 +14,7 @@
 
     --title-font: "Gloock", serif;;
     --secondary-font: "Petrona", serif;
+    --special-font:"Climate Crisis", serif;
 }
 
 *{
@@ -56,16 +57,10 @@ header{
     align-items: center;
 }
 
-.exploreTitle{
-    font-family: var(--title-font), serif;
-    font-weight: 400;
-    font-style: normal;
-}
-
 .exploreOptions{
     display: flex;
     gap: 64px;
-    font-family: "Petrona", serif;
+    font-family: var(--secondary-font);
     font-size: 24px;
     font-optical-sizing: auto;
     font-weight: 400;
@@ -87,6 +82,14 @@ header{
     max-width: 150px;
     transition: 0.5s ease-in-out;
 }
+
+.logoBox{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
 
 
 /* Header Hovers */
@@ -145,7 +148,7 @@ main{
 
 .exotic{
     display: inline-block;
-    font-family: "Climate Crisis", sans-serif;
+    font-family: var(--special-font);
     font-size: var(--XL-font-size);
     color: var(--accent-color);
     text-shadow: 18px 20px 10px #217552;
@@ -163,6 +166,7 @@ main{
     background-clip: text;
     text-shadow: none;
 }
+
 
 /* animation */
 

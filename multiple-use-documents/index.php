@@ -13,33 +13,7 @@ require __DIR__ . '/booking.php';
 
 
 <body>
-    <header>
-        <div class="navBox">
-            <div>
-                <nav class="optionBoxOne">
-                    <div class="exploreOptions">
-                        <a class="headerLink" href="#">Envoirment</a>
-                        <a class="headerLink" href="#">Rooms</a>
-                    </div>
-                </nav>
-            </div>
-
-            <div class="logoBox">
-                <a href="/multiple-use-documents/index.php">
-                    <img class="logo" src="/images/Hunter-Liscence.svg" alt="Logo">
-                </a>
-            </div>
-
-            <div>
-                <nav class="optionBoxTwo">
-                    <div class="exploreOptions">
-                        <a class="headerLink" href="#">Deals</a>
-                        <a class="headerLink" href="/single-use-documents/bookingsite.php">Booking</a>
-                    </div>
-                </nav>
-            </div>
-        </div>
-    </header>
+    <?php require __DIR__ . '/header.php' ?>
     <main>
         <div class="mainContent">
             <div class="mainDescription">
@@ -47,6 +21,8 @@ require __DIR__ . '/booking.php';
                 <h2 class="descriptionTitleh2">Book your stay now</h2>
             </div class="cardBox">
             <div class="imageCards">
+                <img src="" alt="">
+                <img src="" alt="">
                 <img src="" alt="">
                 <img src="" alt="">
                 <img src="" alt="">

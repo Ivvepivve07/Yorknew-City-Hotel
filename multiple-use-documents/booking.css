@@ -1,3 +1,70 @@
+:root{
+    --main-color: #1B2A41;
+    --accent-color: #2CEAA3;
+    --background-color: #1f3d2f; 
+
+    --small-gap: 8px;
+    --medium-gap: 16px;
+    --large-gap: 32px;
+    --extralarge-gap: 64px;
+
+    --M-font-size: 24px;
+    --L-font-size: 48px;
+    --XL-font-size: 96px;
+
+    --title-font: "Gloock", serif;;
+    --secondary-font: "Petrona", serif;
+    --special-font:"Climate Crisis", serif;
+}
+
+/* main */
+
+.bookingMain{
+    margin: var(--medium-gap);
+    padding-top: var(--XL-font-size);
+    width: 60vw;
+
+}
+
+/* form */
+form{
+    margin: 0;
+}
+
+form > div{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: var(--medium-gap);
+}
+
+form input,
+form select,
+form button{
+    width: fit-content;
+}
+
+label{
+    color: white;
+    font-family: var(--secondary-font);
+    font-size: var(--L-font-size);
+}
+
+span{
+    font-family: var(--special-font);
+    color: var(--accent-color);
+}
+
+.inputFeild{
+    width: fit-content;
+}
+
+.inputFeild input,
+.inputFeild select{
+    box-sizing: border-box;
+    width: 100%;
+}
+
+/* error message styles */
 .errorMessage{
     display: flex;
     flex-direction: column;
