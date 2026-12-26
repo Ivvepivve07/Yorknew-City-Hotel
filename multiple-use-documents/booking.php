@@ -1,6 +1,10 @@
 <?php
 
-require __DIR__ . '/createdb.php';
+declare(strict_types=1);
+
+require __DIR__ . '/../single-use-documents/createdb.php';
+
+$errors = [];
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $name = trim($_POST['inputName'] ?? '');
@@ -9,9 +13,23 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $bookingEnd = $_POST['inputEndDate'] ?? '';
 
     $availableRoom = in_array($roomType, ['budget', 'standard', 'luxury'], true);
-    $availableDate = $bookingStart !== '' && $bookingEnd >= $bookingStart;
 
-    if ($name !== '' && $availableRoom && $availableDate) {
+
+    if ($name === '') {
+        $errors[] = 'Please enter your name';
+    }
+    if (!$availableRoom) {
+        $errors[] = 'Please enter an avalaible room';
+    }
+    if ($bookingStart < '2027-01-01' || $bookingEnd > '2027-01-31') {
+        $errors[] = 'Dates must be in March 2027.';
+    }
+    if ($bookingEnd <= $bookingStart) {
+        $errors[] = 'Please enter eligible date';
+    }
+
+    if (empty($errors)) {
+
         $statement = $database->prepare(
             'INSERT INTO booking(name, room_Type, booking_Start, booking_End)
             VALUES(:name, :roomType, :start, :end)'
@@ -24,7 +42,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             ':end' => $bookingEnd,
         ]);
 
-        header('location: index.php?booked=1');
+        header('Location: /multiple-use-documents/index.php?booked=1');
         exit;
     }
 }

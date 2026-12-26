@@ -1,0 +1,4 @@
+.errorMessage{
+    display: flex;
+    flex-direction: column;
+}

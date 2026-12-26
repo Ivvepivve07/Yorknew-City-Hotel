@@ -121,18 +121,21 @@ main{
 }
 
 .mainDescription{
-    margin: 32px;
+    margin-top: var(--XL-font-size);
 }
 
 .descriptionTitleh1{
+    margin: 0;
     color: white;
     text-shadow: 18px 20px 10px rgba(255, 255, 255, 0.711);
     font-size: var(--XL-font-size);
     letter-spacing: -4;
     font-weight: 300;
+    margin-bottom: var(--L-font-size);
 }
 
 .descriptionTitleh2{
+    margin: 0;
     color: rgb(96, 94, 94);
     font-size: var(--L-font-size);
     font-family: "Petrona";

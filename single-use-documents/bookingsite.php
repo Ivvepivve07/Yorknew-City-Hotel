@@ -1,10 +1,11 @@
-<?php require __DIR__ . '/booking.php'; ?>
+<?php require __DIR__ . '/../multiple-use-documents/booking.php'; ?>
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Yorknew City Hotel</title>
-    <link rel="stylesheet" href="/index.css">
+    <link rel="stylesheet" href="/multiple-use-documents/index.css">
+    <link rel="stylesheet" href="/multiple-use-documents/booking.css">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,7 +25,7 @@
             </div>
 
             <div class="logoBox">
-                <a href="index.php">
+                <a href="/multiple-use-documents/index.php">
                     <img class="logo" src="/images/Hunter-Liscence.svg" alt="Logo">
                 </a>
             </div>
@@ -33,7 +34,7 @@
                 <nav class="optionBoxTwo">
                     <div class="exploreOptions">
                         <a class="headerLink" href="#">Deals</a>
-                        <a class="headerLink" href="/bookingsite.php">Booking</a>
+                        <a class="headerLink" href="/single-use-documents/bookingsite.php">Booking</a>
                     </div>
                 </nav>
             </div>
@@ -50,7 +51,7 @@
         <form action="" method="POST">
             <div>
                 <label for="visitorName">Enter your name</label>
-                <input name="inputName" type="text" id="visitorName" value="" />
+                <input name="inputName" type="text" id="visitorName" required />
             </div>
 
             <div>
@@ -66,16 +67,20 @@
             <div>
 
                 <label for="bookingStart">Choose first day of booking</label>
-                <input name="inputStartDate" type="date" id="bookingStart" value="" />
+                <input name="inputStartDate" type="date" id="bookingStart" min="2027-01-01" required />
             </div>
             <div>
-                <label for="bookingEnd">Choose last day of booking</label>
-                <input name="inputEndDate" type="date" id="bookingEnd" value="" />
+                <label for=" bookingEnd">Choose last day of booking</label>
+                <input name="inputEndDate" type="date" id="bookingEnd" min="2027-01-01" max="2027-03-31" required />
             </div>
             <div>
                 <button>confirm information</button>
             </div>
         </form>
+
+        <?php foreach ($errors as $error): ?>
+            <p class="errorMessage"><?= htmlspecialchars($error) ?></p>
+        <?php endforeach; ?>
 
 
     </main>

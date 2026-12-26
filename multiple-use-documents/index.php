@@ -25,7 +25,7 @@ require __DIR__ . '/booking.php';
             </div>
 
             <div class="logoBox">
-                <a href="index.php">
+                <a href="/multiple-use-documents/index.php">
                     <img class="logo" src="/images/Hunter-Liscence.svg" alt="Logo">
                 </a>
             </div>
@@ -34,7 +34,7 @@ require __DIR__ . '/booking.php';
                 <nav class="optionBoxTwo">
                     <div class="exploreOptions">
                         <a class="headerLink" href="#">Deals</a>
-                        <a class="headerLink" href="/bookingsite.php">Booking</a>
+                        <a class="headerLink" href="/single-use-documents/bookingsite.php">Booking</a>
                     </div>
                 </nav>
             </div>
