@@ -93,4 +93,16 @@ span{
     border-radius: 16px;
     border: none;
     text-align: center;
+    transition: 0.3s ease-in-out;
+}
+
+.roomField,
+.startField,
+.endField,
+.confirmField{
+    cursor: pointer;
+}
+.confirmField:hover{
+    scale: 0.9;
+    background-color: white;
 }
