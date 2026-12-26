@@ -50,7 +50,7 @@ require __DIR__ . '/../multiple-use-documents/booking.php';
                         <input class="endField" name="inputEndDate" type="date" id="bookingEnd" min="2027-01-01" max="2027-03-31" required />
                     </div>
                     <div class="inputFeild confirmButton">
-                        <button class="confirmField">confirm information</button>
+                        <button class="confirmField">Confirm information!</button>
                     </div>
                 </form>
             </div>
