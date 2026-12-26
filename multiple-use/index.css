@@ -44,7 +44,7 @@ header{
     justify-content: space-evenly;
     align-items: center;
     width: 60vw;
-    border-radius: 48px;
+    border-radius: 32px;
     background-color: rgba(0, 0, 0, 0.375);
     transition: background-color 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
     box-shadow: 0px 8px 20px 2px var(--accent-color);

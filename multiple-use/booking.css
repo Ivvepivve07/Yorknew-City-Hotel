@@ -102,6 +102,9 @@ span{
 .confirmField{
     cursor: pointer;
 }
+
+/* form hover */
+
 .confirmField:hover{
     scale: 0.9;
     background-color: white;

@@ -10,7 +10,7 @@
         </div>
 
         <div class="logoBox">
-            <a href="/multiple-use-documents/index.php">
+            <a href="/multiple-use/index.php">
                 <img class="logo" src="/images/Hunter-Liscence.svg" alt="Logo">
             </a>
         </div>
@@ -19,7 +19,7 @@
             <nav class="optionBoxTwo">
                 <div class="exploreOptions">
                     <a class="headerLink" href="#">Deals</a>
-                    <a class="headerLink" href="/single-use-documents/bookingsite.php">Booking</a>
+                    <a class="headerLink" href="/single-use/bookingsite.php">Booking</a>
                 </div>
             </nav>
         </div>
