@@ -2,22 +2,15 @@
 
 declare(strict_types=1);
 
+require __DIR__ . '/head.php';
+
 require __DIR__ . '/booking.php';
 ?>
 
 <!DOCTYPE html>
 <html lang="en">
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Yorknew City Hotel</title>
-    <link rel="stylesheet" href="/index.css">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Gloock&family=Petrona:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-</head>
 
 <body>
     <header>
@@ -50,8 +43,8 @@ require __DIR__ . '/booking.php';
     <main>
         <div class="mainContent">
             <div class="mainDescription">
-                <h1>The Worlds most <br> <span>exotic</span> island</h1>
-                <h2>Book your stay now</h2>
+                <h1 class="descriptionTitleh1">The Worlds most <br> <span class="exotic">exotic</span> island</h1>
+                <h2 class="descriptionTitleh2">Book your stay now</h2>
             </div class="cardBox">
             <div class="imageCards">
                 <img src="" alt="">

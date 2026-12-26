@@ -1,8 +1,16 @@
 :root{
     --main-color: #1B2A41;
     --accent-color: #2CEAA3;
+    --background-color: #1f3d2f; 
 
+    --small-gap: 8px;
     --medium-gap: 16px;
+    --large-gap: 32px;
+    --extralarge-gap: 64px;
+
+    --M-font-size: 24px;
+    --L-font-size: 48px;
+    --XL-font-size: 96px;
 
     --title-font: "Gloock", serif;;
     --secondary-font: "Petrona", serif;
@@ -12,10 +20,15 @@
     box-sizing: border-box;
 }
 
-body{
-    margin: 0;
-    background-color: var(--main-color);
+
+body {
+  background-color: #1f3d2f; 
+  background-image: radial-gradient(#4a6b57 1px, transparent 1px);
+    background-size: 32px 32px;
+    animation: site-fade-in 1.8s ease-out both;
 }
+
+
 
 /* header */ 
 header{
@@ -30,11 +43,12 @@ header{
     justify-content: space-evenly;
     align-items: center;
     width: 60vw;
-    border-radius: 64px;
-    background-color: rgba(255, 255, 255);
-    transition: background-color 0.3s ease-in-out;
-    box-shadow: inset 0px -4px 15px 2px var(--accent-color);
+    border-radius: 48px;
+    background-color: rgba(0, 0, 0, 0.375);
+    transition: background-color 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    box-shadow: 0px 8px 20px 2px var(--accent-color);
 }
+
 
 .optionBoxOne, .optionBoxTwo{
     display: flex;
@@ -43,7 +57,7 @@ header{
 }
 
 .exploreTitle{
-    font-family: "Gloock", serif;
+    font-family: var(--title-font), serif;
     font-weight: 400;
     font-style: normal;
 }
@@ -51,29 +65,22 @@ header{
 .exploreOptions{
     display: flex;
     gap: 64px;
-    
     font-family: "Petrona", serif;
     font-size: 24px;
     font-optical-sizing: auto;
     font-weight: 400;
-    font-style: normal;   
+    font-style: normal;
 }
 
 .headerLink{
-    color: black;
+    color: white;
     padding: 6px;
-    border-radius:32px;
+    font-size: var(--M-font-size);
+    border-radius: 20px;
     text-decoration: underline;
     text-decoration-color: var(--accent-color);
     transition: 0.3s ease-in-out;
     
-}
-
-
-
-.logoBox{
-    display: flex;
-    justify-content: center;
 }
 
 .logo{
@@ -89,12 +96,14 @@ header{
 
 header:has(.logo:hover) .navBox{
     background-color: #2CEAA3;
+    box-shadow: 0px 8px 20px 2px #2CEAA3;
 }
 
 .headerLink:hover{
     overflow: hidden;
     background-color: var(--accent-color);
 }
+
 
 /* main */
 main{
@@ -109,7 +118,56 @@ main{
     width: 60vw;
     height: 60vh;
     border-radius: 64px;
-    background-color: rgba(255, 255, 255);
-    transition: background-color 0.3s ease-in-out;
-    box-shadow: inset 0px -4px 15px 2px var(--accent-color);
+}
+
+.mainDescription{
+    margin: 32px;
+}
+
+.descriptionTitleh1{
+    color: white;
+    text-shadow: 18px 20px 10px rgba(255, 255, 255, 0.711);
+    font-size: var(--XL-font-size);
+    letter-spacing: -4;
+    font-weight: 300;
+}
+
+.descriptionTitleh2{
+    color: rgb(96, 94, 94);
+    font-size: var(--L-font-size);
+    font-family: "Petrona";
+    letter-spacing: -4;
+    font-weight: 300;
+}
+
+.exotic{
+    display: inline-block;
+    font-family: "Climate Crisis", sans-serif;
+    font-size: var(--XL-font-size);
+    color: var(--accent-color);
+    text-shadow: 18px 20px 10px #217552;
+    font-weight: 100;
+    font-style: oblique;
+    letter-spacing: 1;
+    transition: 0.3s ease-in-out;
+}
+
+.exotic:hover{
+    color: transparent;
+    background-image: url("/images/eszter-matrai-minijungle2.gif");
+    background-position: center;
+    background-size: cover;
+    background-clip: text;
+    text-shadow: none;
+}
+
+/* animation */
+
+@keyframes site-fade-in {
+        from {
+                opacity: 0;
+        }
+        to {
+                opacity: 1;
+        }
 }
