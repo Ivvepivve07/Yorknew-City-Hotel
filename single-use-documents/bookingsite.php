@@ -54,6 +54,7 @@ require __DIR__ . '/../multiple-use-documents/booking.php';
                     </div>
                 </form>
             </div>
+            <div class="bookingOptions"></div>
         </div>
 
         <?php foreach ($errors as $error): ?>
