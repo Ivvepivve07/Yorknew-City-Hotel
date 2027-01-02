@@ -68,3 +68,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         }
     }
 }
+
+$bookings = $database->query(
+    'SELECT booking_Start, booking_End FROM booking
+    WHERE room_Type = :roomType'
+)->fetchAll(PDO::FETCH_ASSOC);
