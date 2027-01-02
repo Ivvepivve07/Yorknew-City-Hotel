@@ -2,7 +2,6 @@
 
 declare(strict_types=1);
 
-require __DIR__ . '/../multiple-use/head.php';
 require __DIR__ . '/../multiple-use/booking.php';
 ?>
 
@@ -10,6 +9,7 @@ require __DIR__ . '/../multiple-use/booking.php';
 <html lang="en">
 
 <head>
+    <?php require __DIR__ . '/../multiple-use/head.php'; ?>
     <link rel="stylesheet" href="/multiple-use/booking.css">
 </head>
 
@@ -22,6 +22,25 @@ require __DIR__ . '/../multiple-use/booking.php';
         <?php endif; ?>
 
         <div class="bookingMain">
+            <div class="calendarBox">
+                <h1 class="calendarTitle">Calender</h1>
+                <div class="calendarInfo">
+                    <h2 class="freeInfo">Day is Free: <span class="freeBox"></span></h2>
+                    <h2 class="bookedInfo">Day is Booked: <span class="bookedBox"></span></h2>
+                </div>
+                <div class="calendar">
+                    <?php for ($i = 1; $i <= 31; $i++): ?>
+                        <?php $date = sprintf('2027-01-%02d', $i); ?>
+                        <?php $isBooked = false; ?>
+                        <?php foreach ($bookings as $booking) {
+                            if ($date >= $booking['booking_Start'] && $date < $booking['booking_End']) {
+                                $isBooked = true;
+                            }
+                        } ?>
+                        <span class="<?= $isBooked ? 'booked' : 'free' ?>"><?= ($i) ?></span>
+                    <?php endfor; ?>
+                </div>
+            </div>
             <div class="bookingForm">
 
                 <form action="" method="POST">
@@ -43,11 +62,11 @@ require __DIR__ . '/../multiple-use/booking.php';
                     <div class="inputFeild">
 
                         <label for="bookingStart">Choose <span>First</span> Day:</label>
-                        <input class="startField" value="name here" name="inputStartDate" type="date" id="bookingStart" min="2027-01-01" required />
+                        <input class="startField" name="inputStartDate" type="date" id="bookingStart" min="2027-01-01" max="2027-01-31" required />
                     </div>
                     <div class="inputFeild">
                         <label for="bookingEnd">Choose <span>Last</span> Day</label>
-                        <input class="endField" name="inputEndDate" type="date" id="bookingEnd" min="2027-01-01" max="2027-03-31" required />
+                        <input class="endField" name="inputEndDate" type="date" id="bookingEnd" min="2027-01-01" max="2027-01-31" required />
                     </div>
                     <div class="inputFeild confirmButton">
                         <button class="confirmField">Confirm information!</button>

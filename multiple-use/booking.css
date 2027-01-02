@@ -3,6 +3,10 @@
     --accent-color: #2CEAA3;
     --background-color: #1f3d2f; 
 
+    --text-color-main: white;
+    --text-color-special:var(--accent-color);
+
+
     --small-gap: 8px;
     --medium-gap: 16px;
     --large-gap: 32px;
@@ -24,6 +28,85 @@
     padding-top: var(--XL-font-size);
     width: 60vw;
 
+}
+
+/* calendar */
+
+.calendarBox{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    width: fit-content;
+}
+
+/* calender text*/
+
+.calendarTitle{
+    color: white;
+    font-family: var(--special-font);
+    
+}
+
+.calenderInfo{
+    display: flex;
+    flex-direction: row;
+
+}
+
+.freeInfo, .bookedInfo{
+    color: white;
+    font-family: var(--title-font);
+}
+
+.freeBox, .bookedBox{
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+}
+
+.freeBox{
+    background-color: #2CEAA3;
+}
+.bookedBox{
+    background-color: red;
+}
+
+/* calender dates */
+
+.calendar{
+    background-color: hsla(0, 0%, 0%, 0.5);
+    padding: 8px;
+    gap: 8px;
+    border-radius: 8px;
+
+
+    text-align: center;
+    display: grid;
+    grid-template-columns: repeat(7,1fr);
+    width: fit-content;
+}
+
+.free, .booked{
+    border-radius: 4px ;
+    padding: 2px;
+    color: white;
+    transition: 0.5s ease-in-out;
+    border: 1px solid;
+    border-color: white;
+}
+
+.free{
+    background-color: green;
+}
+
+.booked{
+    background-color: red;
+}
+
+.free:hover, .booked:hover{
+    transform: scale(1.1);
 }
 
 /* form */
@@ -73,7 +156,9 @@ span{
 
 /* error message styles */
 .errorMessage{
+    color: white;
     display: flex;
+    justify-content: center;
     flex-direction: column;
 }
 
@@ -109,3 +194,4 @@ span{
     scale: 0.9;
     background-color: white;
 }
+
